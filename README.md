@@ -7,9 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/prateek-sharma-1b4882264/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ppprateeksharma006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://pravexio.com"><img src="https://img.shields.io/badge/Pravexio_Labs-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Pravexio Labs"/></a>
-  <a href="https://play.google.com/store/apps/details?id=verge.app"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
-</p>
+  <a href="https://pravexio.com"><img src="https://img.shields.io/badge/Pravexio_Labs-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Pravexio Labs"/></a></p>
 
 ---
 
@@ -48,7 +46,7 @@
 
 ### 🤖 How I work
 - **AI-native, engineer-owned.** I use Claude Code and other AI tools daily to plan, build, review and test faster. I own the design, the architecture and every line that ships.
-- **Ship, then measure.** Every app has CI/CD, staged releases and real metrics (Play Console vitals, retention, conversion) driving the next release.
+- **Ship, then measure.** Every app has CI/CD, staged releases and real metrics (crash rate, retention, conversion) driving the next release.
 - **Privacy by default.** Ask for the fewest permissions, collect the least data, and explain why.
 
 <details>
